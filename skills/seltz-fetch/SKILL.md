@@ -22,4 +22,4 @@ Answer the user's question from the page content and include the source URL.
 
 ## If Seltz is not connected
 
-Tell the user to check that the Seltz plugin is enabled and that their API key from https://console.seltz.ai is set.
+Tell the user to check that the Seltz plugin is enabled and that they are signed in with their Seltz account: in Antigravity, open Customizations > Installed > MCP Servers and click Authenticate next to Seltz. They can create an account at https://console.seltz.ai/?utm_source=antigravity&utm_medium=integration&utm_campaign=marketplace.
